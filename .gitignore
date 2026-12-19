@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+saves/
+backups/
+ember_lite.py
+*.sav
+main_backup.py
